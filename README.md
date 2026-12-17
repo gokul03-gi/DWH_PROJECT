@@ -35,4 +35,4 @@ These insights empower stakeholders with key business metrics, enabling strategi
 
 ## 🌟 About Me
 
-Hi there! I'm **Gokulakrishnan N**, also known as **NGK**. I'm an ROBOTICS student and passionate developer on a mission to share enjoyable and engaging content!
+Hi there! I'm **Gokulakrishnan N**, also known as **NGK**. I'm an ROBOTICS student on a mission to share enjoyable and engaging content!
